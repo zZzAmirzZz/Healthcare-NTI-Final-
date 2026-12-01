@@ -2,7 +2,6 @@ Comprehensive Healthcare Data Analysis
 
 End-to-end healthcare data analysis using SQL Server, Excel, Python, and Power BI. The project joins relational data, reviews data quality, explores patient and service patterns, and presents results in an interactive dashboard.
 
-> This README reflects the supplied presentation. It does not claim measured business impact.
 
 ## Objectives
 
@@ -47,8 +46,6 @@ The Python section describes a 24-column dataset: 1 datetime, 1 floating-point, 
 | Sheffield patients | About 0.3K of each gender |
 | Other cities | Glasgow and Leeds are reported as lowest among the cities shown |
 | Gender by city | Broadly balanced male/female distribution in the chart |
-
-These are descriptive results. Confirm units, measure definitions, satisfaction scale, and rounding against the source data or Power BI model before reuse.
 
 
 
